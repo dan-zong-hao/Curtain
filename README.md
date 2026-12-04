@@ -90,7 +90,7 @@ Curtain can watch for a period of keyboard and mouse inactivity and start protec
 - **A small, responsive handle.** Quick to toggle, attached to the window as it moves or resizes.
 - **Whole-desktop privacy.** Manual full-screen protection, including multi-monitor coverage.
 - **Smart idle behavior.** Temporarily uncover an individual window during an idle-protection session; when the next idle threshold is reached, Curtain protects it again.
-- **Updates without surprise restarts.** Check and download updates in the background; you decide when to install and restart.
+- **Updates only when you ask.** This build never checks or downloads updates in the background. **Check for updates** uses the original Curtain feed, and installing from it replaces this build with a version without the screen saver and storage features.
 - **Taskbar-friendly minimize.** Minimize Curtain to the taskbar; closing the window still sends it to the tray.
 - **Saved app protection.** Curtain saves protection settings and clear areas for each app across restarts. Use **Remove protection** to clear them.
 - **Diagnostics and feedback.** Keep local diagnostics, create a ZIP, and submit it only when you choose; a failed upload leaves the ZIP on your device.

@@ -1079,7 +1079,8 @@ public sealed partial class MainWindow : Window
     private void ApplySettingsToControls()
     {
         StartupSwitch.IsOn = _settings.StartWithWindows;
-        AutoUpdateCheck.IsChecked = _settings.AutoDownloadUpdates;
+        AutoUpdateCheck.IsChecked = LocalUpdateService.AutomaticUpdates && _settings.AutoDownloadUpdates;
+        AutoUpdateCheck.IsEnabled = LocalUpdateService.AutomaticUpdates;
         ApplyAutoProtectionControls();
         RefreshHotkeyKeycaps();
         LanguageCombo.SelectedValue = _settings.Language;
@@ -1154,7 +1155,7 @@ public sealed partial class MainWindow : Window
     private void StartAutomaticUpdateTimer(bool initial)
     {
         _autoUpdateTimer.Stop();
-        if (_disposed || !_settings.AutoDownloadUpdates || !_backgroundUpdates.IsInstalled) return;
+        if (_disposed || !LocalUpdateService.AutomaticUpdates || !_settings.AutoDownloadUpdates || !_backgroundUpdates.IsInstalled) return;
         _autoUpdateTimer.Interval = initial ? TimeSpan.FromMinutes(2) : TimeSpan.FromHours(24);
         _autoUpdateTimer.Start();
     }
@@ -1164,7 +1165,7 @@ public sealed partial class MainWindow : Window
         sender.Stop();
         try
         {
-            if (!_disposed && _settings.AutoDownloadUpdates)
+            if (!_disposed && LocalUpdateService.AutomaticUpdates && _settings.AutoDownloadUpdates)
             {
                 _automaticUpdateInProgress = true;
                 RefreshUpdateActionButton();

@@ -416,6 +416,7 @@
   <data name="StartupHint" xml:space="preserve"><value>登录 Windows 后在后台启动 Curtain。</value></data>
   <data name="LanguageHint" xml:space="preserve"><value>选择显示语言，也可跟随 Windows。</value></data>
   <data name="AutoUpdateHint" xml:space="preserve"><value>后台下载更新，安装时间由你决定。</value></data>
+  <data name="AutoUpdateOff" xml:space="preserve"><value>此版本已关闭自动更新，不会在后台检查或下载。需要时可点击「检查更新」，但更新源是原版 Curtain，安装后会替换为不含屏保和存储功能的原版。</value></data>
   <data name="IdleProtectHint" xml:space="preserve"><value>电脑闲置时自动遮挡隐私内容。</value></data>
   <data name="IdleMinutesHint" xml:space="preserve"><value>等待键盘和鼠标无操作的时长。</value></data>
   <data name="IdleScopeHint" xml:space="preserve"><value>选择已添加的窗口或要保护的显示器。</value></data>

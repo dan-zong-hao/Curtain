@@ -416,6 +416,7 @@
   <data name="StartupHint" xml:space="preserve"><value>Start Curtain in the background when you sign in to Windows.</value></data>
   <data name="LanguageHint" xml:space="preserve"><value>Choose a display language or follow Windows.</value></data>
   <data name="AutoUpdateHint" xml:space="preserve"><value>Download updates in the background; choose when to install.</value></data>
+  <data name="AutoUpdateOff" xml:space="preserve"><value>Automatic updates are off in this build. Check for updates uses the original Curtain feed, and installing from it replaces this build with a version that has no screen saver or storage features.</value></data>
   <data name="IdleProtectHint" xml:space="preserve"><value>Automatically cover private content when your computer is idle.</value></data>
   <data name="IdleMinutesHint" xml:space="preserve"><value>How long to wait without keyboard or mouse activity.</value></data>
   <data name="IdleScopeHint" xml:space="preserve"><value>Choose added windows or which displays to protect.</value></data>

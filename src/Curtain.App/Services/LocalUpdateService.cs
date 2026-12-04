@@ -12,6 +12,11 @@ internal sealed class LocalUpdateService
     // Keep the existing Velopack channel "win" for the beta test releases.
     internal const string BetaFeedUrl = "https://curtain-updates.cheneylab.cn/beta";
 
+    // This build adds features the original project does not ship, and the feed above belongs to that project.
+    // It never checks or downloads in the background, so an upstream release cannot replace it unless the
+    // user asks for one with Check for updates.
+    internal static bool AutomaticUpdates => false;
+
     internal UpdateManager CreateManager() => new(BetaFeedUrl);
 
     internal string InstalledVersion

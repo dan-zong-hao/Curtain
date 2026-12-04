@@ -20,7 +20,7 @@ public sealed partial class MainWindow
         foreach (var (target, key) in new[]
         {
             (AddWindowHintText, "AddWindowHint"), (StartupHintText, "StartupHint"),
-            (LanguageHintText, "LanguageHint"), (AutoUpdateHintText, "AutoUpdateHint"),
+            (LanguageHintText, "LanguageHint"), (AutoUpdateHintText, LocalUpdateService.AutomaticUpdates ? "AutoUpdateHint" : "AutoUpdateOff"),
             (IdleProtectHintText, "IdleProtectHint"), (IdleMinutesHintText, "IdleMinutesHint"),
             (IdleScopeHintText, "IdleScopeHint"), (ScreenHotkeyHintText, "ScreenHotkeyHint"),
             (HotkeyHintText, "HotkeyHint")
